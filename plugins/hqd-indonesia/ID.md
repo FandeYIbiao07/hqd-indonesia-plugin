@@ -1,5 +1,9 @@
 # Asisten penjualan HQD Indonesia
 
+[Aktifkan Dot dengan satu klik](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#dot/start) · [Lisensi MITNC-1.1](LICENSE)
+
+Untuk Dot, buka tautan di browser bawaan ChatGPT desktop, masuk dengan akun yang diundang dan aktifkan izin baca selama 24 jam. Izin aktif tetap berlaku. Biarkan halaman terbuka saat memakai alat situs. Langkah berikut khusus untuk plugin Codex.
+
 Buka [akses asisten pribadi](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#manage/connectors), lalu pilih “Asisten pribadi lain”. Gunakan pengelola kredensial yang aman untuk menyediakan variabel lingkungan `HQD_ASSISTANT_KEY` kepada proses Codex. Mulai sesi baru. Plugin hanya dapat membaca data sesuai izin akun Anda. Jangan kirim kunci melalui percakapan atau menuliskannya dalam berkas konfigurasi.
 
 ## Contoh pertanyaan

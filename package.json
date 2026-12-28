@@ -1,6 +1,7 @@
 {
   "name": "hqd-indonesia-plugin",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Read-only HQD Indonesia sales summaries and price coverage over MCP stdio.",
   "private": true,
   "type": "module",
@@ -14,7 +15,8 @@
     "bin/",
     "examples/",
     "test/",
-    "INSTALL.md"
+    "INSTALL.md",
+    "LICENSE"
   ],
   "scripts": {
     "start": "node bin/hqd-indonesia.mjs",

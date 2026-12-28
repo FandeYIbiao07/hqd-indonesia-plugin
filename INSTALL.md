@@ -1,5 +1,7 @@
 # 本地 MCP 客户端安装
 
+使用 Dot 可以直接[一键开通网页只读](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start)，无需安装本地客户端。客户端及文档适用 [MITNC-1.1](LICENSE)。
+
 本指南适用于 Codex CLI 和支持本地 MCP 标准输入输出（stdio）的客户端。客户端在你的电脑上运行，使用个人授权读取 HQD 印尼销售汇总。GitHub 下载不授予业务权限。销售站内的私有 Dot 插件使用另一套登录和授权方式，本指南不提供 ChatGPT Dot 一键安装。
 
 支持远程 HTTP MCP 的 Codex 用户也可以按 [Codex 插件市场安装指引](CODEX.md) 操作。市场插件和本地 stdio 客户端使用同名服务与工具，**请只选择一种安装方式**。
