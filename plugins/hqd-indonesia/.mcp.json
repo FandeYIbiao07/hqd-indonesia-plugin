@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hqd_indonesia": {
+      "type": "http",
+      "url": "https://jkgiyplivazufmpvbiij.supabase.co/functions/v1/hqd-assistant/mcp",
+      "bearer_token_env_var": "HQD_ASSISTANT_KEY"
+    }
+  }
+}

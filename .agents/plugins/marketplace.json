@@ -1,0 +1,20 @@
+{
+  "name": "hqd-tools",
+  "interface": {
+    "displayName": "HQD Indonesia"
+  },
+  "plugins": [
+    {
+      "name": "hqd-indonesia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hqd-indonesia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

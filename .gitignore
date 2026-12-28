@@ -1,0 +1,12 @@
+.env
+.env.*
+node_modules/
+*.log
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
+.local/
+*.pem
+*.key
+credentials*

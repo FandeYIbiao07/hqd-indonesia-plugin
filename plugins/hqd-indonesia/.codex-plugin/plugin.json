@@ -1,0 +1,26 @@
+{
+  "name": "hqd-indonesia",
+  "version": "1.0.0",
+  "description": "只读查询 HQD 印尼销售汇总与价格证据覆盖。Akses baca saja untuk ringkasan penjualan dan cakupan bukti harga HQD Indonesia.",
+  "author": {
+    "name": "HQD Indonesia"
+  },
+  "homepage": "https://github.com/FandeYIbiao07/hqd-indonesia-plugin",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HQD Indonesia",
+    "shortDescription": "印尼销售查询 / Ringkasan penjualan Indonesia",
+    "longDescription": "使用本人只读授权查询资料范围、拜访、签单和价格资料。Gunakan izin pribadi untuk melihat cakupan data, kunjungan, kerja sama, dan bukti harga.",
+    "developerName": "HQD Indonesia",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "查看我的可读范围和数据截止日",
+      "Ringkas kunjungan dan kerja sama untuk semua periode.",
+      "核对本月价格证据覆盖情况"
+    ]
+  }
+}

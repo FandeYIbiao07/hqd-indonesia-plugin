@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hqd_indonesia": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE_PATH_TO_REPO/bin/hqd-indonesia.mjs"
+      ]
+    }
+  }
+}

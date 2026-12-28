@@ -1,0 +1,24 @@
+{
+  "name": "hqd-indonesia-plugin",
+  "version": "1.0.0",
+  "description": "Read-only HQD Indonesia sales summaries and price coverage over MCP stdio.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "hqd-indonesia": "bin/hqd-indonesia.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "test/",
+    "INSTALL.md"
+  ],
+  "scripts": {
+    "start": "node bin/hqd-indonesia.mjs",
+    "test": "node test/client.mjs",
+    "config:codex": "node examples/codex-config.mjs"
+  }
+}
