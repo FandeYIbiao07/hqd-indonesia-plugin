@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: LicenseRef-MITNC-1.1
-// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 HQD Indonesia. See LICENSE for the full terms.
 // Offline preload used by the test process only. Never imports a production credential.
 const expected = process.env.HQD_ASSISTANT_KEY;
 const json = (body, init = {}) => new Response(JSON.stringify(body), {

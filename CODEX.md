@@ -1,6 +1,6 @@
 # HQD Indonesia for Codex
 
-[一键开通 Dot 网页只读](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start) · [Aktifkan Dot](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#dot/start) · [MITNC-1.1](LICENSE)
+[一键永久开通 Dot 网页只读](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start) · [Aktifkan Dot](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#dot/start) · [MITNC-1.0](LICENSE)
 
 [中文使用指南](plugins/hqd-indonesia/ZH.md) · [Panduan Bahasa Indonesia](plugins/hqd-indonesia/ID.md)
 

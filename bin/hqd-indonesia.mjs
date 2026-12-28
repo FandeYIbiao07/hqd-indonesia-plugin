@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// SPDX-License-Identifier: LicenseRef-MITNC-1.1
-// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 HQD Indonesia. See LICENSE for the full terms.
 // Public MCP stdio client. Only a fixed, authenticated HTTPS service supplies data.
 import { once } from 'node:events';
 
@@ -115,7 +115,7 @@ async function handle(msg) {
     return ok({
       protocolVersion: versions.includes(params.protocolVersion) ? params.protocolVersion : versions[0],
       capabilities: { tools: { listChanged: false } },
-      serverInfo: { name: 'hqd-indonesia', version: '1.1.0' }
+      serverInfo: { name: 'hqd-indonesia', version: '1.2.0' }
     });
   }
   if (!initialized) return error(id, -32002, 'Initialize first');

@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: LicenseRef-MITNC-1.1
-// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 HQD Indonesia. See LICENSE for the full terms.
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { randomBytes } from 'node:crypto';

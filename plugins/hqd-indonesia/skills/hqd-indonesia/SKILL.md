@@ -1,6 +1,6 @@
 ---
 name: hqd-indonesia
-license: MITNC-1.1 (see ../../LICENSE)
+license: MITNC-1.0 (see ../../LICENSE)
 description: "Read-only HQD Indonesia sales, visit, agreement, and price coverage queries. 用于 HQD 印尼销售简报、拜访、签单和渠道价格证据查询。Untuk ringkasan penjualan HQD Indonesia, kunjungan, kerja sama, dan cakupan bukti harga."
 ---
 

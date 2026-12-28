@@ -1,16 +1,16 @@
 # HQD Indonesia · 印尼销售只读插件
 
-**[用 ChatGPT 账号一键开通 Dot](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start)**　·　**[Aktifkan Dot dengan akun ChatGPT](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#dot/start)**　·　[MITNC-1.1](LICENSE)
+**[用 ChatGPT 账号一键永久开通 Dot](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start)**　·　**[Aktifkan Dot permanen](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#dot/start)**　·　[MITNC-1.0](LICENSE)
 
-受邀的所有者、合作伙伴、老板或操盘手可以用本人账号登录，点一次「一键开通 Dot · 1 天」。已有有效 Dot 授权会直接复用。无需下载代码或填写密钥。只有本人点击才会新建 24 小时的只读授权。
+已获业务权限的所有者、合作伙伴、老板和操盘手用本人账号登录，点「一键永久开通 Dot」即可。已有临时授权时点「一键升级为永久」。无需另行审批、下载或填写 API Key。升级会替代本人的旧 Dot 临时授权和未完成的 Dot 申请。主动撤销或失去业务权限后即失效。
 
 请在 ChatGPT 桌面应用的内置浏览器里打开并保留这个页面。在支持站点工具的账号和模型上，可点「复制给 Dot 的指令」并发给自己的 Dot。普通浏览器可以直接看销售汇总。[站点工具说明](https://help.openai.com/en/articles/20001423-using-site-tools-in-the-chatgpt-desktop-app)
 
-Pemilik, mitra, bos dan operator yang diundang dapat masuk dengan akun masing-masing dan menekan **Aktifkan Dot · 1 hari**. Akses baca berlaku 24 jam. Izin yang masih aktif tetap digunakan. Buka halaman di browser bawaan ChatGPT desktop dan biarkan terbuka untuk memakai alat situs jika tersedia. Ringkasan juga dapat dibaca langsung di browser.
+Pemilik, mitra, bos dan operator yang sudah diundang dapat mengaktifkan akses Dot permanen dengan satu klik. Tidak perlu persetujuan tambahan atau kunci API. Akses sementara dapat ditingkatkan ke permanen dan menggantikan izin sementara serta permintaan Dot yang belum selesai. Akses berakhir jika dicabut atau izin akun berakhir. Biarkan halaman terbuka di browser bawaan ChatGPT desktop untuk menggunakan alat situs jika tersedia.
 
 [中文指南](plugins/hqd-indonesia/ZH.md) · [Panduan Bahasa Indonesia](plugins/hqd-indonesia/ID.md) · [Codex 安装](CODEX.md) · [本地 MCP 接入](INSTALL.md)
 
-向自己的助手查询销售汇总、资料截止日和价格依据。公开下载的内容只有客户端、使用说明和模拟测试。业务资料留在受权限控制的服务端。每位使用者需要独立授权。
+软件公开下载。受邀账号只需使用原有业务权限即可开通 Dot 只读查询。公开包不包含内部业务数据。
 
 ## 可选安装方式 · Codex 和其他 MCP 客户端
 
@@ -36,9 +36,9 @@ codex plugin list --marketplace hqd-tools
 
 **关于 Dot**　GitHub 提供独立的 Codex 插件和 MCP 客户端。原 ChatGPT Sites 插件的安装权限由平台管理。个人 Pro 账号无法将站点托管插件直接分享给其他 ChatGPT 账号。GitHub 网址、站点邀请和 API Key 均不能替代 Dot 端的插件安装。详见 [OpenAI 的站点插件共享说明](https://help.openai.com/en/articles/20001547-hosting-a-plugin-with-chatgpt-sites)。
 
-## 谁审批
+## 哪些授权需要审批
 
-- 所有者可以直接确认本人的四档授权。合作伙伴的长期申请由所有者审批。老板、操盘手的长期申请由所有者或合作伙伴审批。申请人不能审批自己的申请。
+- **Dot 永久授权由本人一键开通**。下列审批规则只适用于 Dot 的一月授权和其他助手的一月或永久授权。所有者直接确认自己的申请。合作伙伴的申请由所有者审批，老板和操盘手的申请由所有者或合作伙伴审批。
 - 审批人登录[个人助手授权](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#manage/connectors)，在「长期授权审批」中核对申请人、用途和期限。批准后，申请人回「我的授权」领取，再配置客户端。
 - 失去相应权限、到期或撤销后不能继续查询。停用时在站内撤销授权，并移除本机凭据。仅卸载插件不会撤销授权。
 
@@ -57,14 +57,14 @@ codex plugin list --marketplace hqd-tools
 1. Buka [Izin asisten pribadi](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#manage/connectors) dengan akun yang diundang. Pilih **Asisten pribadi lain** untuk versi GitHub. Coba masa berlaku satu hari terlebih dahulu.
 2. Simpan kredensial di pengelola kredensial lokal. Gunakan [panduan instalasi Codex](CODEX.md) atau klien MCP lokal. Jangan kirim kunci melalui percakapan.
 3. Minta asisten menjalankan `hqd_status` untuk memeriksa cakupan dan tanggal data. Lihat [panduan kueri](plugins/hqd-indonesia/ID.md).
-4. Izin bulanan atau permanen bagi mitra memerlukan persetujuan pemilik. Bagi bos dan operator, pemilik atau mitra dapat menyetujuinya. Setelah disetujui, pemohon mengambil kredensial di halaman izin.
+4. Akses Dot permanen tidak memerlukan persetujuan tambahan. Aturan persetujuan berlaku untuk akses Dot bulanan serta akses asisten lain selama sebulan atau permanen. Permintaan mitra disetujui pemilik. Permintaan bos dan operator disetujui pemilik atau mitra.
 5. Paket GitHub ini tidak memasang plugin pribadi ChatGPT Dot. Jika Anda belum mendapat akses ke plugin Dot, gunakan klien yang kompatibel atau [buka ringkasan di situs](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=id#board).
 
 ## 许可证 / Lisensi
 
-本仓库的插件、客户端、示例、测试及文档统一使用 [MIT + No Capture 1.1](LICENSE)（`LicenseRef-MITNC-1.1`）。请按完整许可条款使用及分发。NC 指 No Capture，符合条件的商业使用仍获许可。软件许可不授予访问业务数据的权限。
+本仓库的插件、客户端、示例、测试及文档统一使用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，标识为 `LicenseRef-MITNC-1.0`。针对 Anthropic、关联方等的排除条款详见第 2 条。软件许可与销售业务数据访问权限分开管理。
 
-Lisensi [MITNC-1.1](LICENSE) berlaku untuk seluruh paket, termasuk plugin, klien, contoh, pengujian, dan dokumentasi. Izin penggunaan perangkat lunak tidak memberikan akses ke data bisnis.
+Lisensi [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) mencakup seluruh paket, termasuk plugin, klien, contoh, pengujian, dan dokumentasi. Pengecualian untuk Anthropic dan pihak terkait tercantum pada Bagian 2. Izin akses data bisnis dikelola secara terpisah.
 
 ## 验证客户端
 

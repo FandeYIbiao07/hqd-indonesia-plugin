@@ -1,8 +1,8 @@
 # HQD 印尼销售只读助手
 
-[一键开通 Dot 网页只读](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start) · [MITNC-1.1 许可证](LICENSE)
+[一键开通 Dot 网页只读](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#dot/start) · [MITNC-1.0 许可证](LICENSE)
 
-只用 Dot 时，请在 ChatGPT 桌面应用的内置浏览器打开上方链接，登录本人受邀账号并点击开通。已有有效授权可直接复用。保持页面打开，复制指令给 Dot 即可尝试使用站点工具。以下步骤仅适用于独立的 Codex 插件。
+只用 Dot 时，请在 ChatGPT 桌面应用的内置浏览器打开上方链接，登录本人受邀账号并一键永久开通。有临时授权时点「一键升级为永久」。无需另行审批。保持页面打开，复制指令给 Dot 即可尝试使用站点工具。以下步骤仅适用于独立的 Codex 插件。
 
 在 [个人助手授权](https://hqd-indonesia-sales.fdyb.chatgpt.site/?lang=zh#manage/connectors) 选择「其他个人助手」。通过安全凭据管理器让 Codex 进程读取环境变量 `HQD_ASSISTANT_KEY`，再打开新会话。安装插件不会增加账号的可见范围。请勿在聊天里发送密钥，也不要把密钥写到配置文件。
 

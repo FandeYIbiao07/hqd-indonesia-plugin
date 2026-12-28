@@ -1,6 +1,6 @@
 {
   "name": "hqd-indonesia-plugin",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "description": "Read-only HQD Indonesia sales summaries and price coverage over MCP stdio.",
   "private": true,
